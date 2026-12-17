@@ -1,0 +1,13 @@
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'VoltageRank.positivePowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoltageRank.vanishForms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoltageRank.noCubicResonance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoltageRank.offEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoltageRank.diagonalAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoltageRank.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoltageRank.recoverTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+Core polynomial brackets and determinant -19350 verified
+Orthogonal splitting, voltage correction, translation and recovery verified
+Weak scaling, cancellation, inverse variation and graph orders verified
+Signed cubic weights, quadratic kernel and power elimination verified
+Quadratic equations, parity, diagonal and off-diagonal elimination verified
